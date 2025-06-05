@@ -1,0 +1,12 @@
+Welcome to the Oracle-Basic-1- wiki!
+![Screenshot 2025-06-04 215435](https://github.com/user-attachments/assets/4d97a07a-0114-45df-bd90-a2fb8a349e56)
+![Screenshot 2025-06-04 215415](https://github.com/user-attachments/assets/cd386e04-3dc0-4d53-be56-65a86ec11a06)
+![Screenshot 2025-06-04 215527](https://github.com/user-attachments/assets/b0b36c5d-1197-46a3-bd63-7df2a3acbd34)
+![Screenshot 2025-06-04 215553](https://github.com/user-attachments/assets/d904cc66-63ba-45ab-82fe-136d68216c4a)
+![Screenshot 2025-06-05 221921](https://github.com/user-attachments/assets/5722996c-9106-429c-80a2-3d9b21d414ca)
+![Screenshot 2025-06-05 222438](https://github.com/user-attachments/assets/11c98590-49b8-4b8d-8b9d-ff187fbd4f4a)
+![Screenshot 2025-06-05 223054](https://github.com/user-attachments/assets/7fc226da-4acd-4973-93e5-d0e4bba46aca)
+![Screenshot 2025-06-05 223414](https://github.com/user-attachments/assets/0f8486f9-ff35-4315-9769-be5ed7349ac2)
+![Screenshot 2025-06-05 223650](https://github.com/user-attachments/assets/59ac1ae1-ec9b-4883-a1e0-69d43c586ea0)
+![Screenshot 2025-06-05 224744](https://github.com/user-attachments/assets/160ff696-c9af-43e0-979a-c7a10dc1bb28)
+![Screenshot 2025-06-05 225100](https://github.com/user-attachments/assets/813d629a-9c9d-4049-8724-93a476332387)
